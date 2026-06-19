@@ -1,0 +1,14 @@
+[project]
+name = "theory-atlas"
+version = "0.1.0"
+description = "Parser, renderer, and validator for Theory Atlas block grammar documents"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+theory-atlas = "theory_atlas.cli:main"
+ta = "theory_atlas.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

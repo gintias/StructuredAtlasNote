@@ -1,0 +1,8 @@
+document_id: algebraic-syntax-fol
+title: "Theory Atlas — Algebraic Syntax into First-Order Logic"
+schema_id: theory-atlas-block-grammar
+schema_version: "0.1.0"
+canonical: markdown
+parse_status: complete-reference-union-parse
+source_file: atlas.md
+generated_dir: generated

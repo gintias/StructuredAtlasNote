@@ -1,0 +1,37 @@
+{
+  "source": "/mnt/data/theory_atlas_perfect_parse_package/THEORY_ATLAS_PARSED_GROUND_TRUTH.md",
+  "record_count": 437,
+  "counts": {
+    "object_entry": 145,
+    "engine_callout": 23,
+    "diagram_mermaid": 40,
+    "frontmatter": 1,
+    "title_heading": 1,
+    "prose_paragraph": 13,
+    "display_math_block": 2,
+    "horizontal_rule": 47,
+    "map_heading": 1,
+    "part_heading": 3,
+    "room_orientation": 46,
+    "room_heading": 43,
+    "admonition_callout": 22,
+    "hands_up_handoff": 37,
+    "synthesis_label": 9,
+    "table_block": 3,
+    "list_block": 1
+  },
+  "source_lines": 2553,
+  "total_nonblank_lines": 1793,
+  "parsed_nonblank_lines": 1793,
+  "unparsed_nonblank_lines": 0,
+  "shape_overlap_checks": {
+    "object metadata rows (needs/yields/links)": 0,
+    "engine markers": 0,
+    "mermaid fences": 0,
+    "callout markers": 0,
+    "hands-up markers": 0,
+    "bold-dot lines": 0,
+    "display math fences": 0,
+    "table rows": 0
+  }
+}

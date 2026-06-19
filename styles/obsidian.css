@@ -1,0 +1,4 @@
+/* Theory Atlas Obsidian starter styles */
+.markdown-preview-view .callout[data-callout="note"] { }
+.markdown-preview-view .callout[data-callout="warning"] { }
+.markdown-preview-view .callout[data-callout="result"] { }

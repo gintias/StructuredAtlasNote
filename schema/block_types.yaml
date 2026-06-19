@@ -1,0 +1,30 @@
+schema_id: theory-atlas-block-grammar
+schema_version: 0.1.0
+canonical_surface: obsidian_markdown
+roundtrip_requirement: exact_when_raw_text_preserved
+block_types:
+  - frontmatter
+  - title_heading
+  - part_heading
+  - room_heading
+  - map_heading
+  - section_heading
+  - horizontal_rule
+  - room_orientation
+  - object_entry
+  - engine_callout
+  - admonition_callout
+  - diagram_mermaid
+  - hands_up_handoff
+  - table_block
+  - display_math_block
+  - synthesis_label
+  - list_block
+  - code_fence
+  - prose_paragraph
+  - blank_lines
+primary_records:
+  object_entry:
+    required_fields: [handle, name, essence, datum, needs, yields, links]
+  engine_callout:
+    required_fields: [handle, name, description, formal_statement, drives, powered_by, enables]
